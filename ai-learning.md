@@ -1,6 +1,6 @@
 # 📚 AI Learning Notes
 
-Updated: Sat Nov 28 11:14:22 UTC 2026
+Updated: Sun Nov 29 11:20:34 UTC 2026
 
 ##   arXiv Query: search_query=cat:cs.AI&amp;id_list=&amp;start=0&amp;max_results=5
 
