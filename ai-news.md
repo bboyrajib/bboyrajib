@@ -1,6 +1,6 @@
 # 🧠 Daily AI News
 
-Updated: Thu Dec 17 09:07:56 UTC 2026
+Updated: Fri Dec 18 09:02:22 UTC 2026
 
 - [Don't post generated/AI-edited comments. HN is for conversation between humans](https://news.ycombinator.com/newsguidelines.html#generated)
 - [Airfoil](https://ciechanow.ski/airfoil/)
