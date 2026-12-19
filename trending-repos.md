@@ -1,14 +1,14 @@
 # 🚀 Trending GitHub Repositories
 
-Updated: Fri Dec 18 09:02:22 UTC 2026
+Updated: Sat Dec 19 08:49:53 UTC 2026
 
-- [tensorflow/tensorflow](https://github.com/tensorflow/tensorflow) ⭐ 200229
-- [huggingface/transformers](https://github.com/huggingface/transformers) ⭐ 169997
-- [microsoft/ML-For-Beginners](https://github.com/microsoft/ML-For-Beginners) ⭐ 92890
-- [fighting41love/funNLP](https://github.com/fighting41love/funNLP) ⭐ 85109
-- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) ⭐ 75022
-- [scikit-learn/scikit-learn](https://github.com/scikit-learn/scikit-learn) ⭐ 68573
-- [gradio-app/gradio](https://github.com/gradio-app/gradio) ⭐ 44335
-- [ashishpatel26/500-AI-Machine-learning-Deep-learning-Computer-vision-NLP-Projects-with-code](https://github.com/ashishpatel26/500-AI-Machine-learning-Deep-learning-Computer-vision-NLP-Projects-with-code) ⭐ 38125
-- [TheAlgorithms/C-Plus-Plus](https://github.com/TheAlgorithms/C-Plus-Plus) ⭐ 34977
-- [lutzroeder/netron](https://github.com/lutzroeder/netron) ⭐ 33802
+- [tensorflow/tensorflow](https://github.com/tensorflow/tensorflow) ⭐ 200253
+- [huggingface/transformers](https://github.com/huggingface/transformers) ⭐ 169994
+- [microsoft/ML-For-Beginners](https://github.com/microsoft/ML-For-Beginners) ⭐ 92902
+- [fighting41love/funNLP](https://github.com/fighting41love/funNLP) ⭐ 85125
+- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) ⭐ 75026
+- [scikit-learn/scikit-learn](https://github.com/scikit-learn/scikit-learn) ⭐ 68585
+- [gradio-app/gradio](https://github.com/gradio-app/gradio) ⭐ 44341
+- [ashishpatel26/500-AI-Machine-learning-Deep-learning-Computer-vision-NLP-Projects-with-code](https://github.com/ashishpatel26/500-AI-Machine-learning-Deep-learning-Computer-vision-NLP-Projects-with-code) ⭐ 38128
+- [TheAlgorithms/C-Plus-Plus](https://github.com/TheAlgorithms/C-Plus-Plus) ⭐ 34981
+- [lutzroeder/netron](https://github.com/lutzroeder/netron) ⭐ 33805
