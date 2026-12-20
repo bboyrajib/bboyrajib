@@ -1,14 +1,14 @@
 # 🚀 Trending GitHub Repositories
 
-Updated: Sat Dec 19 08:49:53 UTC 2026
+Updated: Sun Dec 20 08:55:59 UTC 2026
 
-- [tensorflow/tensorflow](https://github.com/tensorflow/tensorflow) ⭐ 200253
-- [huggingface/transformers](https://github.com/huggingface/transformers) ⭐ 169994
-- [microsoft/ML-For-Beginners](https://github.com/microsoft/ML-For-Beginners) ⭐ 92902
-- [fighting41love/funNLP](https://github.com/fighting41love/funNLP) ⭐ 85125
-- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) ⭐ 75026
-- [scikit-learn/scikit-learn](https://github.com/scikit-learn/scikit-learn) ⭐ 68585
-- [gradio-app/gradio](https://github.com/gradio-app/gradio) ⭐ 44341
-- [ashishpatel26/500-AI-Machine-learning-Deep-learning-Computer-vision-NLP-Projects-with-code](https://github.com/ashishpatel26/500-AI-Machine-learning-Deep-learning-Computer-vision-NLP-Projects-with-code) ⭐ 38128
-- [TheAlgorithms/C-Plus-Plus](https://github.com/TheAlgorithms/C-Plus-Plus) ⭐ 34981
+- [tensorflow/tensorflow](https://github.com/tensorflow/tensorflow) ⭐ 200272
+- [huggingface/transformers](https://github.com/huggingface/transformers) ⭐ 170039
+- [microsoft/ML-For-Beginners](https://github.com/microsoft/ML-For-Beginners) ⭐ 92918
+- [fighting41love/funNLP](https://github.com/fighting41love/funNLP) ⭐ 85137
+- [josephmisiti/awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) ⭐ 75029
+- [scikit-learn/scikit-learn](https://github.com/scikit-learn/scikit-learn) ⭐ 68618
+- [gradio-app/gradio](https://github.com/gradio-app/gradio) ⭐ 44347
+- [ashishpatel26/500-AI-Machine-learning-Deep-learning-Computer-vision-NLP-Projects-with-code](https://github.com/ashishpatel26/500-AI-Machine-learning-Deep-learning-Computer-vision-NLP-Projects-with-code) ⭐ 38140
+- [TheAlgorithms/C-Plus-Plus](https://github.com/TheAlgorithms/C-Plus-Plus) ⭐ 34985
 - [lutzroeder/netron](https://github.com/lutzroeder/netron) ⭐ 33805
