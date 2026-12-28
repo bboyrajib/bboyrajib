@@ -1,6 +1,6 @@
 # 🧠 Daily AI News
 
-Updated: Sun Dec 27 09:43:30 UTC 2026
+Updated: Mon Dec 28 10:43:16 UTC 2026
 
 - [Don't post generated/AI-edited comments. HN is for conversation between humans](https://news.ycombinator.com/newsguidelines.html#generated)
 - [Airfoil](https://ciechanow.ski/airfoil/)
@@ -11,4 +11,4 @@ Updated: Sun Dec 27 09:43:30 UTC 2026
 - [I believe there are entire companies right now under AI psychosis](https://twitter.com/mitchellh/status/2055380239711457578)
 - [IDF killed Gaza aid workers at point blank range in 2025 massacre: Report](https://www.dropsitenews.com/p/israeli-soldiers-tel-sultan-gaza-red-crescent-civil-defense-massacre-report-forensic-architecture-earshot)
 - [I'm Tired of Talking to AI](https://orchidfiles.com/im-tired-of-ai-generated-answers/)
-- [Bypassing airport security via SQL injection](https://ian.sh/tsa)
+- [Open-source AI backers are organizing for a Washington fight](https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight)
