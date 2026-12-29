@@ -1,6 +1,6 @@
 # 🧠 Daily AI News
 
-Updated: Mon Dec 28 10:43:16 UTC 2026
+Updated: Tue Dec 29 10:19:28 UTC 2026
 
 - [Don't post generated/AI-edited comments. HN is for conversation between humans](https://news.ycombinator.com/newsguidelines.html#generated)
 - [Airfoil](https://ciechanow.ski/airfoil/)
@@ -10,5 +10,5 @@ Updated: Mon Dec 28 10:43:16 UTC 2026
 - [Gemini AI](https://deepmind.google/technologies/gemini/)
 - [I believe there are entire companies right now under AI psychosis](https://twitter.com/mitchellh/status/2055380239711457578)
 - [IDF killed Gaza aid workers at point blank range in 2025 massacre: Report](https://www.dropsitenews.com/p/israeli-soldiers-tel-sultan-gaza-red-crescent-civil-defense-massacre-report-forensic-architecture-earshot)
-- [I'm Tired of Talking to AI](https://orchidfiles.com/im-tired-of-ai-generated-answers/)
 - [Open-source AI backers are organizing for a Washington fight](https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight)
+- [I'm Tired of Talking to AI](https://orchidfiles.com/im-tired-of-ai-generated-answers/)
